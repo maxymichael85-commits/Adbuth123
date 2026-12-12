@@ -1,0 +1,6 @@
+{
+  "name": "Companio",
+  "description": "Your Time. Your Value. A Dark & Luxury social companionship and activity marketplace for verified adults.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
